@@ -26,11 +26,7 @@ The dashboard focuses on analyzing credit card transactions and presenting finan
 ## 📁 Project Files
 - `Credit_Card_Transaction_Report.pbix` – Power BI dashboard file.
 
-  ---
-## 📸 Dashboard Preview
-
 ---
-
 ## 📸 Dashboard Preview
 
 ![Credit Card Transaction Dashboard](./Screenshot%20.png)
