@@ -29,7 +29,7 @@ The dashboard focuses on analyzing credit card transactions and presenting finan
   ---
 ## 📸 Dashboard Preview
 
-![Credit Card Transaction Dashboard](Screenshot.png)
+![Credit Card Transaction Dashboard](./Screenshot.png)
 
 
 ## 🚀 How to Use
